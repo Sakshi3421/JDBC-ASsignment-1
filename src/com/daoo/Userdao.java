@@ -31,7 +31,7 @@ public class Userdao {
 			
 						e.printStackTrace();
 		}
-		return"user store succefully";
+		return"user store successfully";
 	
 	}
 	
